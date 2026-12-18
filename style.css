@@ -460,6 +460,13 @@ section[id]{scroll-margin-top:88px}
 .checks__d{margin-top:2px;font-size:.98rem;line-height:1.68;color:var(--ink-2);word-break:keep-all}
 .quotebar{margin-top:18px;padding:14px 16px;background:#fff;border-left:5px solid var(--gold-2);border-radius:0 10px 10px 0;font-family:var(--serif);font-weight:700;font-size:1.06rem;line-height:1.6;color:#4A3B1E;box-shadow:0 18px 34px -30px rgba(20,40,70,.5);word-break:keep-all}
 
+.fieldnotes{margin-top:clamp(30px,4.5vw,54px)}
+.fngrid{display:grid;gap:12px;margin-top:16px}
+@media (min-width:880px){.fngrid{grid-template-columns:repeat(3,1fr)}}
+.fn{background:#fff;border:1.5px solid var(--line);border-top:4px solid var(--gold-2);border-radius:12px;padding:18px}
+.fn__k{font-family:var(--serif);font-size:1.45rem;font-weight:700;color:var(--gold);line-height:1}
+.fn__t{margin-top:6px;font-size:1.08rem;font-weight:700;color:var(--navy);line-height:1.5;word-break:keep-all}
+.fn__d{margin-top:6px;font-size:.97rem;line-height:1.72;color:var(--ink-2);word-break:keep-all}
 .fivebox{margin-top:clamp(30px,4.5vw,54px);background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:clamp(18px,2.6vw,30px)}
 .fivegrid{display:grid;gap:10px;margin-top:16px;grid-template-columns:1fr}
 .five{background:#FAF6EC;border:1.5px solid #EBDFC7;border-radius:10px;padding:14px}
