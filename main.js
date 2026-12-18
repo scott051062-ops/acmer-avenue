@@ -233,7 +233,7 @@
       var t = d.querySelector(id);
       if (!t) return;
       e.preventDefault();
-      var top = t.getBoundingClientRect().top + window.scrollY - 72;
+      var top = t.getBoundingClientRect().top + window.scrollY - 92;
       window.scrollTo({ top: top, behavior: reduce ? 'auto' : 'smooth' });
     });
   });
