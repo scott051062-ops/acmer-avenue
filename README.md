@@ -8,6 +8,7 @@
 ```
 landing-avenue/
 ├── index.html          페이지 본문 (한 파일에 모든 섹션)
+├── proposal.html       제안서·영상 한눈에 보기 (홍보영상 바로 재생 → 2027 신년 VIP 제안서 3장 → 상담 CTA)
 ├── style.css           디자인 v2 (화이트 #FFFFFF · 아이보리 #FAF8F4 · 샴페인 #F3EFE6 + 딥네이비·골드 포인트, 큰 글자·전화번호 글자 테두리 강조)
 ├── main.js             스크롤 애니메이션 · 숫자 카운트 · 상담폼 검증/전송 · 접수 모달
 └── assets/
@@ -23,6 +24,7 @@ landing-avenue/
     ├── anchor99.webp · anchor-spa.webp  앵커 테넌트(글로벌국제영재센터·안티에이징 센터) 평면
     ├── edu.webp · spa.webp  (v1 자산 · 예비)
     ├── qr-drive.svg    제안서·영상 드라이브 QR
+    ├── proposal_p1~p3.webp  2027 신년 VIP DM 제안서 3쪽 고해상도(1400×1980)
     ├── og.jpg          카톡·SNS 공유 썸네일(1200×630)
     └── fonts/          제목·본문 서브셋 웹폰트(Noto Serif/Sans KR)
 ```
@@ -121,6 +123,15 @@ var LEAD_EMAIL    = 'sales@example.com';              // 접수 내용을 메일
 - 두 버튼 사이 2px 밝은 골드 구분선(`#D9B96E`), 상·하단 안쪽 하이라이트/섀도로 입체감 추가, 누르는 높이 52px 유지
 - 버튼에 `fbar__sms`·`fbar__reg` 클래스만 추가(링크·기능·번호 변경 없음), 다른 영역 버튼·명함 카드·`og.jpg`·견본주택 주소 0건 규칙 유지
 - 390×844 검수 캡처: `downloads/landing_avenue_v5_bar.png` (320/360/390·데스크톱 1280에서 넘침·줄바꿈 없음, 콘솔 오류 0)
+
+## proposal.html (2026-12-20) — 제안서·영상 한눈에 보기
+
+- 메인 09 섹션 `제안서·영상보기` 버튼(`#video`)이 `proposal.html`로 연결됩니다(기존 드라이브 폴더 링크 대체).
+- **1. 영상:** `아크메르 애비뉴 숏폼 실사버전 세로형(9:16, 35초, 주소 삭제본)` 구글 드라이브 파일 `14EtY7u1R6KC54z9sbHLC9Wi6CDV4kiXQ`를 iframe preview로 페이지 안에서 바로 재생. 드라이브 플레이어 UI가 390px 폭에서 가장 깔끔해, iframe을 390px로 렌더한 뒤 프레임 폭에 맞춰 `transform:scale()`로 축소합니다. 아래 `전체 영상 보기(구글 드라이브)` 링크 1개.
+- **2. 제안서:** `downloads/아크메르_애비뉴_2027_신년VIP_DM제안서_3쪽_A4.pdf` 1~3쪽을 `assets/proposal_p1~p3.webp`(1400×1980, 합계 약 650KB)로 렌더해 세로로 연이어 배치. 아래 `PDF 파일 내려받기 / 인쇄용 열기` 버튼은 드라이브 파일 `10TpjRyQCezgaAAei97Ti9_hA9pkH8rW0` 1개만 연결.
+- **3. CTA:** `정성호 팀장` · 직통 `010.5283.7354` · `문자상담` · 큰 `1555-2160` · `상가 안내 페이지로 돌아가기`(`./`).
+- 상단 고정 미니 헤더: 좌 `← 상가 안내로 돌아가기`(`./`) / 우 `1555-2160`(`tel:1555-2160`).
+- 검수 캡처: `downloads/landing_avenue_proposal_top.png` (390×844 영상+1쪽 시작), `downloads/landing_avenue_proposal_pages.png` (1~3쪽 연이어)
 
 ## 검증 결과 (2026-12-18, Chromium 헤드리스 · v2 재검증 완료)
 

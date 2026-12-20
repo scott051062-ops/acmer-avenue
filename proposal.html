@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>아크메르 애비뉴 | 홍보영상 · 2027 신년 VIP 제안서 한눈에 보기</title>
+<meta name="description" content="동탄 아크메르 애비뉴 상업시설 홍보영상과 2027 신년 VIP 제안서 3장을 한눈에. 영상은 페이지에서 바로 재생, 제안서는 스크롤로 이어서 확인하세요. 문의 1555-2160.">
+<meta name="author" content="아크메르 애비뉴 분양">
+<meta name="theme-color" content="#FBF8F2">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="아크메르 애비뉴 (ACMER AVENUE)">
+<meta property="og:title" content="아크메르 애비뉴 | 홍보영상 · 2027 신년 VIP 제안서">
+<meta property="og:description" content="홍보영상 바로 재생 → 2027 신년 VIP 제안서 3장 연이어 보기 | 문의 1555-2160">
+<meta property="og:image" content="https://scott051062-ops.github.io/acmer-avenue/assets/og.jpg?v=2">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://scott051062-ops.github.io/acmer-avenue/proposal.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="아크메르 애비뉴 | 홍보영상 · 2027 신년 VIP 제안서">
+<meta name="twitter:description" content="홍보영상 바로 재생 → 2027 신년 VIP 제안서 3장 연이어 보기 | 문의 1555-2160">
+<meta name="twitter:image" content="https://scott051062-ops.github.io/acmer-avenue/assets/og.jpg?v=2">
+<meta name="format-detection" content="telephone=no">
+<link rel="preload" as="image" href="assets/proposal_p1.webp">
+<link rel="stylesheet" href="style.css">
+<style>
+/* ============================================================
+   proposal.html 전용 — 영상 + 2027 신년 VIP 제안서 한눈에 보기
+   아이보리 #FBF8F2 · 딥 네이비 #0E2740 · 샴페인 골드 #B59449
+   ============================================================ */
+html{scroll-behavior:smooth}
+body.pv{background:#FBF8F2;padding-bottom:0;color:#152232}
+.pvmain{padding-top:56px}
+
+/* ---------- 상단 고정 미니 헤더 ---------- */
+.pvh{position:fixed;inset:0 0 auto 0;z-index:60;background:rgba(251,248,242,.96);border-bottom:1.5px solid #E6DCC8;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 8px 22px -20px rgba(14,39,64,.5)}
+.pvh__in{display:flex;align-items:center;justify-content:space-between;gap:8px;max-width:860px;height:56px;margin:0 auto;padding:0 12px}
+.pvh__back{display:inline-flex;align-items:center;gap:5px;min-height:40px;padding:0 13px 0 9px;border:1.5px solid #D6C39B;border-radius:999px;background:#fff;color:#14263D;font-weight:700;font-size:.92rem;letter-spacing:-.02em;white-space:nowrap;transition:border-color .2s,background .2s}
+.pvh__back:hover{border-color:#B59449;background:#FBF6EA}
+.pvh__back svg{width:17px;height:17px;flex:0 0 auto;color:#B59449}
+.pvh__tel{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 13px;border-radius:999px;border:2px solid #D4AE62;background:linear-gradient(180deg,#1D3E6B,#102745);color:#FFE24D;font-weight:800;font-size:1rem;letter-spacing:.01em;white-space:nowrap;box-shadow:0 3px 0 #0B1B31}
+.pvh__tel svg{width:16px;height:16px;flex:0 0 auto;color:#F3E7CC}
+@media (max-width:359px){
+  .pvh__back{font-size:.85rem;padding:0 10px 0 7px}
+  .pvh__tel{font-size:.93rem;padding:0 10px}
+}
+
+/* ---------- 공통 ---------- */
+.pvwrap{width:100%;max-width:660px;margin:0 auto;padding-inline:16px}
+.pvsec{position:relative}
+.pv__eyebrow{justify-content:center;font-size:.76rem;letter-spacing:.18em;color:#B59449}
+.pv__eyebrow::before{background:#B59449}
+
+/* ---------- 1. 바로 재생 영상 ---------- */
+.pvsec--video{padding:8px 0 10px;background:#FBF8F2;text-align:center}
+.pvsec--video .pvwrap{max-width:520px}
+.pv__h1{margin-top:1px;font-family:var(--serif);font-weight:700;font-size:clamp(1.36rem,1.24rem + .8vw,1.78rem);line-height:1.28;letter-spacing:-.02em;color:#0E2740;word-break:keep-all}
+.pv__h1 em{font-style:normal;color:#B59449}
+.pvvideo{margin:6px auto 0;width:min(100%,280px)}
+.pvvideo__frame{position:relative;width:100%;aspect-ratio:1080/1920;border-radius:14px;overflow:hidden;border:2.5px solid #B59449;background:#0E2740;box-shadow:0 5px 0 #8E6A2A,0 24px 38px -22px rgba(14,39,64,.6)}
+/* 드라이브 플레이어 UI 는 390px 폭에서 가장 깔끔하게 나와서, 390px 로 렌더한 뒤 프레임 폭에 맞춰 축소한다 */
+.pvvideo__frame iframe{position:absolute;top:0;left:0;width:390px;height:693.34px;border:0;display:block;transform-origin:0 0;transform:scale(.7692)}
+.pvvideo__more{margin-top:6px}
+.pvlink{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:38px;padding:0 15px;border:1.5px solid #CBB689;border-radius:999px;background:#fff;color:#1B3049;font-weight:700;font-size:.9rem;letter-spacing:-.01em;transition:border-color .2s,background .2s}
+.pvlink:hover{border-color:#B59449;background:#FBF6EA}
+.pvlink svg{width:14px;height:14px;flex:0 0 auto;color:#B59449}
+@media (min-width:700px){.pvvideo{width:300px}}
+
+/* ---------- 2. 2027 신년 VIP 제안서 3장 ---------- */
+.pvsec--doc{padding:9px 0 30px;background:#F1EBDE;border-top:1.5px solid #E1D5BD}
+.pvsec--doc .pvwrap{max-width:620px}
+.pvhead{text-align:center}
+.pv__h2{margin-top:1px;font-family:var(--serif);font-weight:700;font-size:clamp(1.5rem,1.32rem + .9vw,1.95rem);line-height:1.28;letter-spacing:-.02em;color:#0E2740;word-break:keep-all}
+.pv__h2 em{font-style:normal;color:#B59449}
+.pv__lead{margin-top:3px;font-size:.88rem;font-weight:700;color:#6E5A2C;letter-spacing:-.01em;line-height:1.55;word-break:keep-all}
+.pvpages{margin:7px 0 0;padding:0;list-style:none;display:grid;gap:20px}
+.pvpage{margin:0}
+.pvpage__no{display:flex;align-items:center;gap:7px;margin:0 0 5px;padding-left:4px;font-size:.82rem;font-weight:700;letter-spacing:.01em;color:#5E5334}
+.pvpage__no b{display:inline-flex;align-items:center;justify-content:center;min-width:31px;height:24px;padding:0 7px;border-radius:999px;background:#0E2740;color:#F3E1B4;font-size:.8rem;font-weight:800;letter-spacing:.02em}
+.pvpage__no::after{content:"";flex:1 1 auto;height:1.5px;background:linear-gradient(90deg,#D2BF97,rgba(210,191,151,0))}
+.pvpage figure{margin:0;border-radius:10px;overflow:hidden;border:1.5px solid #D6C39B;background:#fff;box-shadow:0 22px 36px -26px rgba(14,39,64,.55)}
+.pvpage img{display:block;width:100%;height:auto}
+
+.pvpdf{margin-top:22px;text-align:center}
+.pvpdf__btn{width:100%;max-width:430px;min-height:62px;font-size:1.06rem;letter-spacing:-.02em;padding:0 16px}
+.pvpdf__btn svg{width:21px;height:21px}
+.pvpdf__note{margin-top:9px;font-size:.82rem;color:#6C614A;letter-spacing:.01em;line-height:1.55;word-break:keep-all}
+
+/* ---------- 3. 맨 아래 CTA ---------- */
+.pvsec--cta{
+  background:
+    radial-gradient(120% 70% at 50% 0%,rgba(181,148,73,.24) 0%,rgba(181,148,73,0) 62%),
+    linear-gradient(180deg,#102B48 0%,#0E2740 58%,#0B2036 100%);
+  color:#F6EAD0;padding:34px 0 30px;text-align:center;border-top:4px solid #B59449;
+}
+.pvsec--cta .pvwrap{max-width:480px}
+.pvcta__eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:700;letter-spacing:.18em;color:#E5C580}
+.pvcta__eyebrow::before,.pvcta__eyebrow::after{content:"";width:20px;height:1.5px;background:#B59449}
+.pvcta__name{margin-top:8px;font-family:var(--serif);font-weight:700;font-size:clamp(2rem,1.7rem + 1.6vw,2.6rem);line-height:1.15;letter-spacing:-.01em;color:#fff}
+.pvcta__name span{color:#E5C580;font-size:.74em;margin-left:3px;letter-spacing:0}
+.pvcta__role{margin-top:2px;font-size:.94rem;font-weight:700;color:#BFD0E4;letter-spacing:.02em}
+.pvcta__direct{margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:7px 8px}
+.pvcta__lbl{display:inline-flex;align-items:center;min-height:27px;padding:0 8px;border-radius:7px;background:linear-gradient(180deg,#EED28C,#D4AE62);color:#1B2330;font-size:.78rem;font-weight:800;letter-spacing:.08em}
+.pvcta__num{font-weight:700;font-size:clamp(1.28rem,1.1rem + 1vw,1.62rem);line-height:1.1;letter-spacing:.01em;color:#fff;white-space:nowrap;border-bottom:2px solid rgba(212,174,98,.75);padding-bottom:2px}
+.pvcta__sms{min-height:46px;padding:0 13px;border-radius:10px;font-size:.94rem;gap:6px;box-shadow:0 3px 0 #8E6A2A}
+.pvcta__sms svg{width:17px;height:17px}
+.pvcta__tel{width:100%;margin-top:16px}
+.pvcta__back{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:48px;margin-top:16px;padding:0 18px;border:1.5px solid rgba(212,174,98,.6);border-radius:999px;color:#F6EAD0;font-weight:700;font-size:.95rem;letter-spacing:-.01em;transition:border-color .2s,background .2s}
+.pvcta__back:hover{border-color:#E5C580;background:rgba(255,255,255,.08)}
+.pvcta__back svg{width:16px;height:16px;color:#E5C580}
+
+/* ---------- 푸터 ---------- */
+.pvfoot{background:#0B2036;color:#9FB3C9;padding:16px 16px calc(20px + env(safe-area-inset-bottom,0px));text-align:center;font-size:.8rem;line-height:1.7;border-top:1px solid rgba(212,174,98,.32)}
+.pvfoot b{color:#E5C580;font-weight:700}
+.pvfoot span{display:block}
+</style>
+</head>
+<body class="pv">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-back" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
+  <symbol id="i-call" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.4 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></symbol>
+  <symbol id="i-sms" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.6 9.6 0 0 1-2.4-.3L4 21l1.4-4.2A8.2 8.2 0 0 1 3 11.5 8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z"/><path d="M8.5 10.5h7M8.5 13.5h4"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M12 11v6M9 14.5l3 3 3-3"/></symbol>
+</svg>
+
+<!-- ===================== 상단 고정 미니 헤더 ===================== -->
+<header class="pvh">
+  <div class="pvh__in">
+    <a class="pvh__back" href="./" aria-label="상가 안내 페이지로 돌아가기">
+      <svg aria-hidden="true"><use href="#i-back"></use></svg><span>상가 안내로 돌아가기</span>
+    </a>
+    <a class="pvh__tel" href="tel:1555-2160" aria-label="전화상담 1555-2160 바로 연결">
+      <svg aria-hidden="true"><use href="#i-call"></use></svg><span class="num">1555-2160</span>
+    </a>
+  </div>
+</header>
+
+<main class="pvmain">
+
+<!-- ===================== 1. 바로 재생 영상 ===================== -->
+<section class="pvsec pvsec--video" id="video">
+  <div class="pvwrap">
+    <p class="eyebrow pv__eyebrow">ACMER AVENUE · VIDEO</p>
+    <h1 class="pv__h1">아크메르 애비뉴 <em>홍보영상</em></h1>
+    <div class="pvvideo">
+      <div class="pvvideo__frame">
+        <iframe src="https://drive.google.com/file/d/14EtY7u1R6KC54z9sbHLC9Wi6CDV4kiXQ/preview"
+                title="아크메르 애비뉴 상가 홍보영상 (세로형 9:16)"
+                allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
+                allowfullscreen loading="eager" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+    </div>
+    <p class="pvvideo__more">
+      <a class="pvlink" href="https://drive.google.com/drive/folders/1yHXop0GbXGH4M1YBZBuroMgFHqFqHEb5" target="_blank" rel="noopener">전체 영상 보기(구글 드라이브)<svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+    </p>
+  </div>
+</section>
+
+<!-- ===================== 2. 2027 신년 VIP 제안서 (3장 연이어 보기) ===================== -->
+<section class="pvsec pvsec--doc" id="proposal">
+  <div class="pvwrap">
+    <div class="pvhead">
+      <p class="eyebrow pv__eyebrow">2027 NEW YEAR · VIP PROPOSAL</p>
+      <h2 class="pv__h2">2027 신년 <em>VIP 제안서</em></h2>
+      <p class="pv__lead">총 3장 — 아래로 스크롤해 이어서 보세요</p>
+    </div>
+
+    <ol class="pvpages">
+      <li class="pvpage" id="page1">
+        <p class="pvpage__no"><b>1쪽</b>2027 신년 VIP 인사장</p>
+        <figure>
+          <img src="assets/proposal_p1.webp" width="1400" height="1980" alt="아크메르 애비뉴 2027 신년 VIP 제안서 1쪽 — 2027 정미년 새해 인사를 드립니다" decoding="async" fetchpriority="high">
+        </figure>
+      </li>
+      <li class="pvpage" id="page2">
+        <p class="pvpage__no"><b>2쪽</b>원장님·사장님께 드리는 제안 1/2</p>
+        <figure>
+          <img src="assets/proposal_p2.webp" width="1400" height="1980" alt="아크메르 애비뉴 2027 신년 VIP 제안서 2쪽 — 매달 나가는 월세, 내 상가 자산으로 바꾸실 때입니다. 5대 핵심 입지·수요" decoding="async">
+        </figure>
+      </li>
+      <li class="pvpage" id="page3">
+        <p class="pvpage__no"><b>3쪽</b>앵커와 조건, 숫자로 확인하십시오 2/2</p>
+        <figure>
+          <img src="assets/proposal_p3.webp" width="1400" height="1980" alt="아크메르 애비뉴 2027 신년 VIP 제안서 3쪽 — 시행사 직영 앵커 테넌트, 상가 확정 분양 조건, 전매 가능" decoding="async">
+        </figure>
+      </li>
+    </ol>
+
+    <div class="pvpdf">
+      <a class="btn btn--gold pvpdf__btn" href="https://drive.google.com/file/d/10TpjRyQCezgaAAei97Ti9_hA9pkH8rW0/view" target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-file"></use></svg>PDF 파일 내려받기 / 인쇄용 열기
+      </a>
+      <p class="pvpdf__note">제안서 3쪽 합본 · A4 인쇄용 PDF</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 3. 맨 아래 CTA ===================== -->
+<section class="pvsec pvsec--cta" id="contact">
+  <div class="pvwrap">
+    <p class="pvcta__eyebrow">DEDICATED MANAGER</p>
+    <p class="pvcta__name">정성호 <span>팀장</span></p>
+    <p class="pvcta__role">아크메르 애비뉴 분양·임대 전담 매니저</p>
+
+    <div class="pvcta__direct">
+      <span class="pvcta__lbl">직통</span>
+      <a class="pvcta__num num" href="tel:01052837354" aria-label="정성호 팀장 직통전화 010.5283.7354">010.5283.7354</a>
+      <a class="btn btn--gold pvcta__sms" href="sms:01052837354"><svg aria-hidden="true"><use href="#i-sms"></use></svg>문자상담</a>
+    </div>
+
+    <a class="telbig pvcta__tel" href="tel:1555-2160" aria-label="전화상담 1555-2160 바로 연결">
+      <span class="telbig__label"><svg aria-hidden="true"><use href="#i-call"></use></svg>전화 한 통이면 호실·분양가 바로 안내</span>
+      <span class="telbig__num">1555-2160</span>
+      <span class="telbig__hint">눌러서 바로 전화 연결</span>
+    </a>
+
+    <a class="pvcta__back" href="./"><svg aria-hidden="true"><use href="#i-back"></use></svg>상가 안내 페이지로 돌아가기</a>
+  </div>
+</section>
+
+<footer class="pvfoot">
+  <span><b>아크메르 애비뉴</b> · 동탄 하이퍼엔드 상업시설</span>
+  <span>경기도 화성시 동탄구 반송동 95·99 · 문의 1555-2160</span>
+  <span>© 2026 ACMER AVENUE. All rights reserved.</span>
+</footer>
+
+</main>
+
+<script>
+/* 드라이브 플레이어 iframe(390px 기준)을 프레임 폭에 맞춰 축소 */
+(function () {
+  var box = document.querySelector('.pvvideo');
+  var fr = box && box.querySelector('iframe');
+  if (!box || !fr) return;
+  var fit = function () {
+    var w = box.clientWidth || 300;
+    fr.style.transform = 'scale(' + (w / 390) + ')';
+  };
+  fit();
+  window.addEventListener('resize', fit);
+  window.addEventListener('load', fit);
+})();
+</script>
+
+</body>
+</html>
