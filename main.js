@@ -6,7 +6,7 @@
         예) 'https://formspree.io/f/abcdwxyz'
      2) LEAD_EMAIL    : 접수 내용을 메일로도 받고 싶을 때 주소
         예) 'sales@example.com'
-   둘 다 비어 있으면 "화면 확인 모달 + 문자 전송"으로 동작합니다.
+   둘 다 비어 있으면 "화면 확인 모달"로만 동작합니다.
    ============================================================ */
 (function () {
   'use strict';
@@ -15,7 +15,6 @@
   var LEAD_EMAIL = '';    // 메일 주소 (없으면 빈 문자열)
   var PAGE_NAME = '아크메르 애비뉴(상가)';
   var TEL_MAIN = '1555-2160';
-  var TEL_SMS = '01052837354';
 
   var d = document;
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -106,8 +105,6 @@
       div.appendChild(dt); div.appendChild(dd);
       sum.appendChild(div);
     });
-    var sms = d.getElementById('smsSend');
-    if (sms) sms.href = 'sms:' + TEL_SMS + '?&body=' + encodeURIComponent(buildSms(payload));
     var mail = d.getElementById('mailSend');
     if (mail) {
       if (LEAD_EMAIL) {
@@ -206,7 +203,7 @@
       submitBtn.innerHTML = '<svg aria-hidden="true"><use href="#i-form"></use></svg>상담 신청하기';
       if (offline && LEAD_ENDPOINT) {
         var note = d.querySelector('.modal__note');
-        if (note) note.textContent = '접수 내용은 화면에 확인되었습니다. 자동 전송이 지연될 수 있으니, 급하시면 전화 또는 문자로도 알려 주세요.';
+        if (note) note.textContent = '접수 내용은 화면에 확인되었습니다. 자동 전송이 지연될 수 있으니, 급하시면 전화로도 알려 주세요.';
       }
     };
 

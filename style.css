@@ -131,10 +131,9 @@ section[id]{scroll-margin-top:88px}
   display:flex;align-items:center;justify-content:space-between;gap:16px;
   height:76px;max-width:var(--max);margin:0 auto;padding-inline:var(--gut);
 }
-.brand{display:flex;align-items:center;gap:10px;color:var(--ink);min-width:0}
-.brand__mark{font-family:var(--serif);font-weight:700;font-size:1.35rem;letter-spacing:.14em;line-height:1;color:var(--navy);white-space:nowrap}
-.brand__sep{width:1.5px;height:22px;background:#C9B184}
-.brand__sub{font-size:.58rem;letter-spacing:.2em;color:#7A6537;line-height:1.3;font-weight:700;text-transform:uppercase}
+.brand{display:flex;align-items:baseline;gap:6px;color:var(--ink);min-width:0}
+.brand__mark{font-family:var(--serif);font-weight:700;font-size:1.3rem;letter-spacing:-.01em;line-height:1.15;color:var(--navy);white-space:nowrap}
+.brand__sub{font-size:.8rem;letter-spacing:.02em;color:#6E5424;line-height:1.15;font-weight:700;white-space:nowrap}
 .site__nav{display:none;gap:18px;font-size:.98rem;font-weight:700;color:#2A3B50;letter-spacing:-.02em;white-space:nowrap}
 .site__nav a{position:relative;padding:8px 1px}
 .site__nav a:hover{color:var(--gold)}
@@ -159,9 +158,9 @@ section[id]{scroll-margin-top:88px}
   .site__in{height:86px}
 }
 @media (max-width:640px){
-  .brand__sep,.brand__sub{display:none}
   .site__in{height:66px;gap:8px}
-  .brand__mark{font-size:1.24rem;letter-spacing:.1em}
+  .brand__mark{font-size:1.12rem}
+  .brand__sub{font-size:.74rem}
   .site__call{padding:7px 9px;gap:5px;border-width:2px}
   .site__call svg{width:15px;height:15px}
 }
@@ -308,15 +307,15 @@ section[id]{scroll-margin-top:88px}
 .chart__t b{color:var(--gold);font-weight:700;white-space:nowrap}
 .chart__t{word-break:keep-all}
 .chart__s{font-size:.92rem;color:var(--muted)}
-.bars{margin-top:14px;display:grid;gap:8px}
+.bars{margin-top:14px;display:grid;gap:9px}
 .bars li{display:grid;grid-template-columns:4.3em 1fr 3.5em;gap:10px;align-items:center}
-.bars__n{font-size:1rem;font-weight:700;color:var(--ink-2)}
-.bars__track{height:20px;background:#F0E9DB;border-radius:999px;overflow:hidden;display:block}
-.bars__fill{display:block;height:100%;width:var(--v);background:linear-gradient(90deg,#E0BE79,#B58B42);border-radius:999px;min-width:8px}
-.bars li:first-child .bars__n{color:var(--navy)}
-.bars li:first-child .bars__fill{background:linear-gradient(90deg,#1F4777,#122742)}
-.bars__v{font-family:var(--serif);font-weight:700;font-size:1.08rem;color:var(--navy);text-align:right}
-.bars li:first-child .bars__v{color:var(--gold)}
+.bars__n{font-size:1.02rem;font-weight:700;color:var(--ink)}
+.bars__track{height:22px;background:#E4DAC7;border:1.5px solid #CDBFA3;border-radius:999px;overflow:hidden;display:block}
+.bars__fill{display:block;height:100%;width:var(--v);background:linear-gradient(90deg,#3A6FA8 0%,#16345A 100%);border-radius:999px;min-width:8px}
+.bars li:first-child .bars__n{color:var(--navy);font-size:1.08rem}
+.bars li:first-child .bars__fill{background:linear-gradient(90deg,#E6A21F 0%,#A8630A 100%)}
+.bars__v{font-family:var(--serif);font-weight:700;font-size:1.14rem;color:var(--navy);text-align:right}
+.bars li:first-child .bars__v{color:#7A4F0B}
 
 /* ---------- 브랜드 리스트 / 5 프리미엄 ---------- */
 .vlist{display:grid;gap:8px;margin-top:12px}
@@ -503,6 +502,14 @@ section[id]{scroll-margin-top:88px}
 .schedlist__k{color:var(--muted);font-weight:700;flex:0 0 auto}
 .schedlist__v{font-weight:700;color:var(--navy);text-align:right;flex:1 1 auto}
 .schedlist__last{background:#FBF4E4;border-radius:8px;border-bottom:0!important;padding:12px 10px!important;margin-top:4px}
+.condterms{margin-top:2px;border-top:1.5px solid #EEE7D9}
+.condterms li{padding:9px 0;border-bottom:1.5px solid #EEE7D9;line-height:1.55;word-break:keep-all}
+.condterms li:last-child{border-bottom:0;padding-bottom:0}
+.condterms__k{display:block;font-size:.99rem;font-weight:700;color:var(--navy)}
+.condterms__k em{font-style:normal;font-weight:500;font-size:.9rem;color:var(--muted);margin-left:2px}
+.condterms__v{display:block;font-size:.99rem;color:var(--ink-2)}
+.condterms__v em{font-style:normal;font-size:.92rem;color:var(--muted)}
+.nw{white-space:nowrap}
 .condnote{margin-top:18px;display:grid;gap:4px}
 
 /* ---------- 영상/제안서 ---------- */
@@ -515,13 +522,16 @@ section[id]{scroll-margin-top:88px}
 .vbox__txt{flex:1 1 280px;min-width:0}
 .vbox__t{font-family:var(--serif);font-size:clamp(1.28rem,1.15rem + .5vw,1.55rem);font-weight:700;color:var(--navy);margin-top:8px;line-height:1.4}
 .vbox__btns{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px}
+.vbox--solo{justify-content:center;padding:clamp(18px,3.4vw,34px)}
+.vbox__solo{width:100%;max-width:420px;min-height:68px;font-size:1.28rem;letter-spacing:-.01em}
+.vbox__solo svg{width:24px;height:24px}
 .vbox__qr{flex:0 0 auto;text-align:center}
 .qr{width:164px;height:164px;background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:10px;margin:0 auto}
 .qr img{width:100%;height:100%;display:block}
 
 /* ---------- 방문/견본주택 ---------- */
 .visit{display:grid;gap:12px;margin-top:clamp(22px,3vw,36px)}
-@media (min-width:860px){.visit{grid-template-columns:1.4fr 1fr 1fr}}
+@media (min-width:860px){.visit{grid-template-columns:1.1fr 1fr}}
 .visit__i{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:clamp(18px,2.6vw,28px);min-width:0}
 .visit__k{font-size:.88rem;letter-spacing:.13em;color:var(--gold);font-weight:700}
 .visit__v{font-family:var(--serif);font-weight:700;font-size:clamp(1.24rem,1.14rem + .5vw,1.5rem);line-height:1.5;margin-top:8px;letter-spacing:-.015em;color:var(--navy);word-break:keep-all}
@@ -691,5 +701,10 @@ html.no-js .reveal{opacity:1;transform:none}
   .hero__badge{font-size:.92rem;left:8px;top:-12px;padding:7px 12px}
   .stats__v,.stat__v{letter-spacing:-.01em}
   .fbar__tellbl{display:none}
-  .bars li{grid-template-columns:3.9em 1fr 3.2em;gap:8px}
+  .bars li{grid-template-columns:3.9em 1fr 3.5em;gap:8px}
+  .brand__mark{font-size:1.02rem}
+  .brand__sub{font-size:.68rem}
+  .site__callNum{font-size:1.06rem}
+  .site__call{padding:6px 8px;gap:4px}
+  .site__call svg{width:14px;height:14px}
 }
