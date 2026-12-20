@@ -132,8 +132,8 @@ section[id]{scroll-margin-top:88px}
   height:76px;max-width:var(--max);margin:0 auto;padding-inline:var(--gut);
 }
 .brand{display:flex;align-items:baseline;gap:6px;color:var(--ink);min-width:0}
-.brand__mark{font-family:var(--serif);font-weight:700;font-size:1.3rem;letter-spacing:-.01em;line-height:1.15;color:var(--navy);white-space:nowrap}
-.brand__sub{font-size:.8rem;letter-spacing:.02em;color:#6E5424;line-height:1.15;font-weight:700;white-space:nowrap}
+.brand__mark{font-family:var(--serif);font-weight:700;font-size:1.42rem;letter-spacing:-.01em;line-height:1.15;color:var(--navy);white-space:nowrap}
+.brand__sub{font-size:.9rem;letter-spacing:.02em;color:#5E4616;line-height:1.15;font-weight:700;white-space:nowrap}
 .site__nav{display:none;gap:18px;font-size:.98rem;font-weight:700;color:#2A3B50;letter-spacing:-.02em;white-space:nowrap}
 .site__nav a{position:relative;padding:8px 1px}
 .site__nav a:hover{color:var(--gold)}
@@ -158,11 +158,24 @@ section[id]{scroll-margin-top:88px}
   .site__in{height:86px}
 }
 @media (max-width:640px){
-  .site__in{height:66px;gap:8px}
-  .brand__mark{font-size:1.12rem}
-  .brand__sub{font-size:.74rem}
+  .site__in{height:68px;gap:8px}
+  .brand__mark{font-size:clamp(1.12rem,5.4vw,1.56rem)}
+  .brand__sub{font-size:clamp(.78rem,3.7vw,.94rem)}
   .site__call{padding:7px 9px;gap:5px;border-width:2px}
   .site__call svg{width:15px;height:15px}
+}
+/* 모바일 헤더: 브랜드 크게 + 우측 1555-2160 버튼과 한 줄 유지 */
+@media (max-width:420px){
+  .site__in{gap:6px;padding-inline:14px}
+  .brand{gap:5px}
+  .brand__mark{font-size:clamp(1.06rem,5.2vw,1.3rem)}
+  .brand__sub{font-size:clamp(.72rem,3.6vw,.86rem)}
+}
+@media (max-width:340px){
+  .site__in{gap:4px}
+  .brand{gap:4px}
+  .brand__mark{font-size:1rem}
+  .brand__sub{font-size:.66rem}
 }
 
 /* ---------- 히어로 ---------- */
@@ -554,6 +567,91 @@ section[id]{scroll-margin-top:88px}
 .biz dt{color:var(--muted);font-weight:700}
 .biz dd{color:var(--ink);font-weight:500;word-break:keep-all}
 
+/* ---------- 전담 매니저 디지털 명함 ---------- */
+.bizcard{
+  position:relative;margin-top:14px;overflow:hidden;
+  border:2.5px solid #D4AE62;border-radius:18px;
+  background:linear-gradient(135deg,#0E2038 0%,#16345C 58%,#12294A 100%);
+  padding:clamp(16px,3.2vw,36px);
+  color:#F6EAD0;
+  box-shadow:0 6px 0 #0B1E38,0 28px 46px -26px rgba(10,25,45,.6);
+}
+.bizcard::before{
+  content:"";position:absolute;right:-18%;top:-42%;width:60%;aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(212,174,98,.30),rgba(212,174,98,0));
+  pointer-events:none;
+}
+.bizcard > *{position:relative;z-index:1}
+.bizcard__head{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 14px;
+  padding-bottom:12px;border-bottom:1px solid rgba(212,174,98,.4);
+}
+.bizcard__eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.16em;color:#E5C580;white-space:nowrap;flex:0 0 auto}
+.bizcard__org{font-family:var(--serif);font-weight:700;font-size:1rem;letter-spacing:.03em;color:#F6EAD0;white-space:nowrap;flex:0 0 auto}
+.bizcard__org span{color:#E5C580;margin-left:4px}
+.bizcard__body{display:grid;gap:16px}
+@media (min-width:860px){
+  .bizcard__body{grid-template-columns:1fr auto;align-items:center;gap:30px}
+}
+.bizcard__who{min-width:0}
+.bizcard__name{
+  margin-top:14px;
+  font-family:var(--serif);font-weight:700;
+  font-size:clamp(2.05rem,1.75rem + 1.4vw,2.75rem);
+  line-height:1.15;letter-spacing:-.01em;color:#FFFFFF;
+}
+.bizcard__name span{color:#E5C580;font-size:.72em;margin-left:4px;letter-spacing:0}
+.bizcard__role{margin-top:2px;font-size:.98rem;font-weight:700;color:#BFD0E4;letter-spacing:.02em}
+.bizcard__contact{margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.bizcard__mobile{
+  display:inline-flex;flex-direction:column;align-items:flex-start;gap:3px;
+  padding:7px 12px 8px;border-radius:10px;
+  border:2px solid rgba(212,174,98,.75);background:rgba(255,255,255,.06);
+  transition:border-color .2s var(--ease),background .2s var(--ease);
+}
+.bizcard__mobile:hover{border-color:#E5C580;background:rgba(255,255,255,.12)}
+.bizcard__lbl{
+  font-size:.74rem;font-weight:700;letter-spacing:.1em;color:#1B2330;
+  background:linear-gradient(180deg,#EED28C,#D4AE62);border-radius:6px;padding:2px 7px;line-height:1.3;
+}
+.bizcard__num{
+  font-weight:700;font-size:clamp(1.2rem,5.5vw,1.8rem);line-height:1.1;letter-spacing:.01em;
+  color:#FFFFFF;white-space:nowrap;
+}
+.bizcard__sms{
+  min-height:46px;padding:0 9px;border-radius:10px;font-size:.92rem;gap:5px;
+  box-shadow:0 3px 0 #8E6A2A;
+}
+.bizcard__sms svg{width:16px;height:16px}
+.bizcard__sms:hover{transform:translateY(-1px)}
+.bizcard__telbox{margin-top:2px;padding-top:14px;border-top:1px solid rgba(212,174,98,.4)}
+@media (min-width:860px){
+  .bizcard__telbox{margin:0;padding:2px 0 2px 28px;border-top:0;border-left:1px solid rgba(212,174,98,.4);text-align:right}
+}
+.bizcard__telLbl{font-size:.8rem;font-weight:700;letter-spacing:.14em;color:#E5C580}
+.bizcard__tel{
+  display:inline-block;margin-top:2px;
+  font-family:var(--sans);font-weight:700;
+  font-size:clamp(2.4rem,13.5vw,4.2rem);
+  line-height:1.05;letter-spacing:.01em;
+  color:var(--phone);
+  -webkit-text-stroke:2px var(--phone-ink);
+  paint-order:stroke fill;
+  text-shadow:
+    0 2.5px 0 var(--phone-ink),2.5px 0 0 var(--phone-ink),-2.5px 0 0 var(--phone-ink),0 -2px 0 var(--phone-ink),
+    2.5px 2.5px 0 var(--phone-ink),-2.5px 2.5px 0 var(--phone-ink),2.5px -2.5px 0 var(--phone-ink),-2.5px -2.5px 0 var(--phone-ink),
+    0 8px 16px rgba(0,0,0,.4);
+  white-space:nowrap;
+}
+.bizcard__hint{margin-top:4px;font-size:.86rem;color:#BFD0E4;letter-spacing:.02em}
+@media (max-width:340px){
+  .bizcard{padding:14px}
+  .bizcard__eyebrow{font-size:.7rem;letter-spacing:.09em}
+  .bizcard__num{font-size:1.08rem}
+  .bizcard__sms{padding:0 8px;font-size:.88rem;gap:4px}
+  .bizcard__contact{gap:5px}
+}
+
 /* ---------- 폼 ---------- */
 .reg{display:grid;gap:clamp(26px,4vw,56px)}
 @media (min-width:980px){.reg{grid-template-columns:.86fr 1.14fr;align-items:start}}
@@ -606,6 +704,18 @@ section[id]{scroll-margin-top:88px}
 .foot__tel a.telmini{background:linear-gradient(180deg,#1C3D68,#102745);border:2.5px solid #D4AE62;color:#F3E7CC}
 .foot__tel a.telmini b{color:var(--phone);-webkit-text-stroke:.5px var(--phone-ink);text-shadow:1px 1px 0 var(--phone-ink),-1px -1px 0 var(--phone-ink),1px -1px 0 var(--phone-ink),-1px 1px 0 var(--phone-ink);font-size:1.15rem}
 .foot__tel svg{width:17px;height:17px}
+.foot__mgr{
+  margin-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;
+  width:fit-content;max-width:100%;
+  padding:11px 14px;border:1.5px solid #D9C7A2;border-radius:10px;background:#FFFDF8;
+  font-size:1.02rem;font-weight:700;color:var(--navy);line-height:1.5;word-break:keep-all;
+}
+.foot__mgrRole{color:var(--gold);letter-spacing:.02em}
+.foot__mgrBar{color:#C9B48A;font-weight:500}
+.foot__mgrName{font-family:var(--serif);font-size:1.08rem}
+.foot__mgrDot{color:#B7A17A}
+.foot__mgr a{border-bottom:1.5px solid var(--gold-line);padding-bottom:1px;font-variant-numeric:tabular-nums}
+.foot__mgr a:hover{border-color:var(--gold);color:var(--gold)}
 .notice{margin-top:20px;display:grid;gap:6px;max-width:64em}
 .notice p{position:relative;padding-left:14px;font-size:.92rem;line-height:1.75;color:#4E5C6B;word-break:keep-all}
 .notice p::before{content:"·";position:absolute;left:2px;color:var(--gold-2);font-weight:700}
@@ -702,8 +812,6 @@ html.no-js .reveal{opacity:1;transform:none}
   .stats__v,.stat__v{letter-spacing:-.01em}
   .fbar__tellbl{display:none}
   .bars li{grid-template-columns:3.9em 1fr 3.5em;gap:8px}
-  .brand__mark{font-size:1.02rem}
-  .brand__sub{font-size:.68rem}
   .site__callNum{font-size:1.06rem}
   .site__call{padding:6px 8px;gap:4px}
   .site__call svg{width:14px;height:14px}
